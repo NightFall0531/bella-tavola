@@ -3,3 +3,143 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+h1 {
+  color: #C3BDB4;
+  font-weight: bold;
+  font-size: 36px;
+  font-family: "Playfair Display", serif;
+  text-transform: capitalize;
+}
+
+h2 {
+  color: #C59A5B;
+  font-size: 20px;
+  letter-spacing: 30%;
+  font-family: "Playfair Display", serif;
+  text-transform: uppercase;
+}
+
+p {
+  color: #F6F0E5;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Lato", sans-serif;
+  word-spacing: 10%;
+}
+
+a {
+  color: #F6F0E5;
+  font-weight: 400;
+  font-size: 16px;
+  font-family: "Lato", sans-serif;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+body {
+  background: #29251F;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  scrollbar-width: none;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 85%;
+  height: 80px;
+  border-bottom: 1px solid #303030;
+  margin-bottom: 20px;
+}
+
+.logo {
+  color: #F6F0E5;
+  font-family: "Italianno", cursive;
+  font-size: 32px;
+  font-weight: 400;
+  width: 70px;
+  line-height: 1;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 15px;
+}
+
+/* Hero Section */
+.hero {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 60px;
+}
+
+.hero img {
+  width: 100%;
+  min-height: 500px;
+  max-height: 650px;
+  object-fit: cover;
+}
+
+.hero div {
+  background-color: #1C0B01;
+  text-align: center;
+  width: 100%;
+  height: 250px;
+  padding: 20px;
+}
+
+.hero div h2 {
+  margin-bottom: 8px;
+}
+
+.hero div h1 {
+  margin-bottom: 4px;
+}
+
+.hero div p {
+  font-weight: bold;
+  color: #C3BDB4;
+  margin-bottom: 24px;
+}
+
+.view {
+  background-color: #722F37;
+  font-size: 12px;
+  color: #C3BDB4;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 8px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.view:hover {
+  background-color: #58252b;
+}
+
+.book {
+  background-color: #29251F;
+  color: #722F37;
+  border: 1px solid #722F37;
+  border-radius: 8px;
+  padding: 10px 8px;
+  cursor: pointer;
+}
+
+.book:hover {
+  background-color: #22201a;
+}
